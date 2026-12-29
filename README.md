@@ -3,6 +3,7 @@
 [![Test](https://github.com/mattoddie/go-distance/actions/workflows/test.yaml/badge.svg)](https://github.com/mattoddie/go-distance/actions/workflows/test.yaml)
 [![Go Reference](https://pkg.go.dev/badge/github.com/mattoddie/go-distance/v2.svg)](https://pkg.go.dev/github.com/mattoddie/go-distance/v2)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/mattoddie/go-distance/badge)](https://scorecard.dev/viewer/?uri=github.com/mattoddie/go-distance)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/19002/badge)](https://www.bestpractices.dev/projects/19002)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A Go package for representing distances, converting between metric and
