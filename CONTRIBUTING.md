@@ -60,7 +60,7 @@ that file with your fix so it becomes a regression test.
 - Use [Conventional Commits](#commit-messages) for commit messages and the
   pull request title.
 
-CI runs the tests on Linux, macOS and Windows, along with linting, fuzzing,
+CI runs the tests on Linux and Windows, along with linting, fuzzing,
 govulncheck and CodeQL. All checks must pass before merging.
 
 ### Commit messages
